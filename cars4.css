@@ -1,4 +1,4 @@
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -6,17 +6,20 @@
 }
 body {
   display: flex;
-  padding-top: 20%;
-  padding-left: 10%;
+  padding-top: 15%;
+  padding-left: 5%;
   gap: 32px;
 }
 
 .sc {
   width: 250px;
+  color: #fff;
   height: 260px;
-  border-radius: 4px ;
-  border: red;
-  background-color: red;
+  border-radius: 4px;
+  background: linear-gradient(red ,blue, black);
+}
+button:hover {
+  background: linear-gradient(red ,blue, black) ;
 }
 
 button {
@@ -24,6 +27,7 @@ button {
   width: 100px;
   height: 20px;
   border-radius: 4px;
+  color: #fff;
 }
 .fr {
   display: flex;
@@ -31,4 +35,4 @@ button {
   width: 70%;
   gap: 42px;
   margin: auto;
-}
+} 
