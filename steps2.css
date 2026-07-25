@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+.sec_1 {
+  width: 100%;
+  height: 600px;
+  display: flex;
+  margin-top: 100px;
+  text-align: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+.sec_but {
+  width: 161px;
+  height: 42px;
+  margin: 0 auto;
+  border: 1px none;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  color: #1572d3;
+  border-radius: 8px;
+  background-color: #1572d31a;
+  font-family: "Poppins", sans-serif;
+}
+.sec_h2 {
+  font-size: 38px;
+  font-weight: 500;
+  color: #333333;
+  line-height: 130%;
+  padding-top: 32px;
+  font-family: "Poppins", sans-serif;
+}
+.sec_icon {
+  gap: 150px;
+  display: flex;
+  justify-content: center;
+}
+
+.icon1 {
+  width: 112px;
+  height: 112px;
+  margin-top: 65px;
+  border-radius: 16px;
+  background: #ecf5ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon1 i {
+  color: #1572d3;
+  font-size: 40px;
+}
+
+.hh {
+  gap: 85px;
+  display: flex;
+  justify-content: center;
+}
+.icon_h4 {
+  margin-right: 15px;
+  font-size: 20px;
+  margin-top: 30px;
+  font-weight: 500;
+  line-height: 150%;
+  font-family: "Poppins", sans-serif;
+}
+.icon_p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6d6d6d;
+  line-height: 150%;
+  margin-top: 15px;
+  font-family: "Poppins", sans-serif;
+}
+.icon_h2 {
+  margin-left: 26px;
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  font-family: "Poppins", sans-serif;
+}
+.icon_p3 {
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6d6d6d;
+  line-height: 150%;
+  margin-top: 15px;
+  font-family: "Poppins", sans-serif;
+}
+.icon_h3 {
+  margin-left: 26px;
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  font-family: "Poppins", sans-serif;
+}
+.icon_p2 {
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6d6d6d;
+  line-height: 150%;
+  margin-top: 15px;
+  font-family: "Poppins", sans-serif;
+}
+.sec_img {
+  width: 100%;
+}
